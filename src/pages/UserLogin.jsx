@@ -17,10 +17,10 @@ const UserLogin = () => {
     setLoading(true);
 
     try {
-      const res = await axios.post(
-        "http://localhost:5000/api/auth/login",
-        { email, password }
-      );
+  const res = await axios.post(
+    "https://smartbin-backend.onrender.com/api/auth/login",
+    { email, password }
+  );
 
       const data = res.data;
 
