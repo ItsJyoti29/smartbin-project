@@ -61,7 +61,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-sky-400 transition">
+                <a href="/" className="hover:text-sky-400 transition">
                   Privacy Policy
                 </a>
               </li>
